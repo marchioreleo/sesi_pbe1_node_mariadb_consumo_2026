@@ -13,3 +13,6 @@
 
 ### Usuário / Cadastrar
 ![usuario_cadastrar.png](usuario_cadastrar.png)
+
+### Mer/Der Conceitual
+![der_energia.png](der_energia.png)
